@@ -1,0 +1,6 @@
+@echo off
+echo 启动医疗质量管理竞赛系统前端...
+echo.
+echo 正在启动开发服务器...
+npm run dev
+pause
